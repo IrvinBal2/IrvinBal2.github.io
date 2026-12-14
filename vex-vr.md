@@ -16,7 +16,7 @@ Level 3: Program the VR Robot to move through the Disk Maze from Start to Finish
 
 ### My Solution
 
-<img width="300" height="300" alt="image" src="" />
+<img width="300" height="300" alt="image" src="https://gcdnb.pbrd.co/images/0Ekg4wg0club.png" />
 
 ### What I Learned
 
