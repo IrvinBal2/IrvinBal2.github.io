@@ -14,6 +14,10 @@ Click here to learn more → [About Me](about.md)
 
 Click here to go to my Notebook → [CS2 Notebook](cs2-notebook.md)
 
+## Robotics Notebook
+
+Click here to go to my Robotics Notebook → [Robotics Notebook](robotics-notebook.md)
+
 ## Engineering Notebook
 
 Click here to go to my Engineering Notebook → [Engineering Notebook](engineering-notebook.md)
