@@ -20,7 +20,9 @@ Level 3: Program the VR Robot to move through the Disk Maze from Start to Finish
 
 ### What I Learned
 
-I learned how to use Front & Back eyes in order to detect certain colors such as Red, Green, and Blue. I also learned that the position b
+I learned how to use Front & Back eyes in order to detect certain colors such as Red, Green, and Blue. 
+I also learned that the position blocks are very useful in this challenge and will also be useful in general for other challenges that need
+a certain position/item to go to.
 
 ## Navigation
 
