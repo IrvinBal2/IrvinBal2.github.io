@@ -20,7 +20,7 @@ Level 3: Program the VR Robot to move through the Disk Maze from Start to Finish
 
 ### What I Learned
 
-Explain what you learned while completing this lesson or challenge. Include programming concepts, blocks, sensors, strategies, or problem-solving skills you practiced.
+I learned how to use Front & Back eyes in order to detect certain colors such as Red, Green, and Blue. I also learned that the position b
 
 ## Navigation
 
